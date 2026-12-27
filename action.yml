@@ -1,0 +1,7 @@
+name: Notes step
+description: Prints a line
+runs:
+  using: composite
+  steps:
+    - run: echo notes 90311
+      shell: bash
